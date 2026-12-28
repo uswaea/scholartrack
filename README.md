@@ -103,7 +103,3 @@ Open http://localhost:5173
 | POST | `/api/ai/read-link/` | `{"url": "...", "text": "..."}` → details + required documents read by Gemini |
 
 All endpoints except register/login require the header `Authorization: Token <token>`. Each user only sees their own data.
-
-## Screenshots
-
-_Add screenshots in a `screenshots/` folder and link them here._
